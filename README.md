@@ -2,13 +2,13 @@
 
 Photo enhancement. Video stabilization and enhancement. Processing runs on
 your phone. The public release candidates are signed APKs for ARM64 Android
-devices and are tested on Pixel 8 Pro.
+devices. See each release for its verification status.
 
-[Download a signed APK](https://github.com/squijello/enhance-ai-releases/releases)
+[Download a signed APK](https://github.com/squijello/enhance-releases/releases)
 
 ## Install and update with Obtainium
 
-Add this repository's URL in Obtainium and enable **Include prereleases**.
+Add `https://github.com/squijello/enhance-releases` in Obtainium and enable **Include prereleases**.
 The app appears as **Enhance** from **squijello**. Future updates keep the
 same Android package ID and signing certificate.
 [Obtainium setup](https://wiki.obtainium.imranr.dev/ui_overview/)
